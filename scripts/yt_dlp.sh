@@ -33,7 +33,7 @@ yt_defaults() {
         --embed-subs \
         --embed-metadata \
         --embed-thumbnail \
-        --format 'bestvideo[height<=?720]+bestaudio/best' \
+        --format 'bestvideo[height<=?1080]+bestaudio/best' \
         "$@"
 }
 
