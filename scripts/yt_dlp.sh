@@ -8,7 +8,7 @@
 # /// script
 # dependencies = [
 #   # https://github.com/yt-dlp/yt-dlp/blob/master/Changelog.md
-#   "yt-dlp==2026.10.21",
+#   "yt-dlp==2026.12.12",
 # ]
 # ///
 
